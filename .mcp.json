@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "ahrefs": {
+      "type": "http",
+      "url": "https://api.ahrefs.com/mcp/mcp"
+    },
+    "similarweb": {
+      "type": "http",
+      "url": "https://mcp.similarweb.com"
+    },
+    "hubspot": {
+      "type": "http",
+      "url": "https://mcp.hubspot.com/anthropic"
+    },
+    "amplitude": {
+      "type": "http",
+      "url": "https://mcp.amplitude.com/mcp"
+    },
+    "notion": {
+      "type": "http",
+      "url": "https://mcp.notion.com/mcp"
+    },
+    "slack": {
+      "type": "http",
+      "url": "https://mcp.slack.com/mcp"
+    },
+    "google-search-console": {
+      "type": "http",
+      "url": "https://YOUR_GSC_MCP_ENDPOINT",
+      "description": "Google Search Console — no official MCP server yet. Options: (1) self-host github.com/pbteja1998/mcp-google-search-console, (2) use a GSC data export workflow, or (3) remove this entry and provide GSC data manually when prompted by audit skills."
+    }
+  }
+}

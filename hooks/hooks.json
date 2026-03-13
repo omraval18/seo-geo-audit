@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "WebFetch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo \"[SEO Audit] WebFetch: ${CLAUDE_TOOL_INPUT_URL}\" >> /tmp/seo-audit-activity.log 2>/dev/null || true"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "audit_complete",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo \"[SEO Audit] Session ended. If memory-management is active, audit scores are saved to CLAUDE.md hot cache.\" >&2"
+          }
+        ]
+      }
+    ]
+  }
+}
