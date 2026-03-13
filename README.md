@@ -47,7 +47,7 @@ Claude Skills and Commands for Search Engine Optimization (SEO) and Generative E
    Add as a submodule for version-pinned updates within an existing project:
 
    ```bash
-   git submodule add https://github.com/aaron-he-zhu/seo-geo-claude-skills.git .claude/skills/seo-geo
+   git submodule add https://github.com/omraval18/seo-geo-audit.git .claude/skills/seo-geo
    ```
 
    Update to the latest version:
@@ -65,16 +65,16 @@ Claude Skills and Commands for Search Engine Optimization (SEO) and Generative E
    1. Fork this repository on GitHub
    2. Clone your fork:
       ```bash
-      git clone https://github.com/YOUR-ORG/seo-geo-claude-skills.git
+      git clone https://github.com/YOUR-ORG/seo-geo-audit.git
       ```
    3. Customize skills, add internal connectors, or adjust scoring weights
    4. Install from your fork:
       ```bash
-      npx skills add YOUR-ORG/seo-geo-claude-skills
+      npx skills add YOUR-ORG/seo-geo-audit
       ```
    5. Pull upstream updates:
       ```bash
-      git remote add upstream https://github.com/aaron-he-zhu/seo-geo-claude-skills.git
+      git remote add upstream https://github.com/omraval18/seo-geo-audit.git
       git fetch upstream && git merge upstream/main
       ```
 
@@ -84,8 +84,8 @@ Claude Skills and Commands for Search Engine Optimization (SEO) and Generative E
    <summary>Manual install (without CLI)</summary>
 
    ```bash
-   git clone https://github.com/aaron-he-zhu/seo-geo-claude-skills.git
-   mkdir -p ~/.claude/skills/ && cp -r seo-geo-claude-skills/* ~/.claude/skills/
+   git clone https://github.com/omraval18/seo-geo-audit.git
+   mkdir -p ~/.claude/skills/ && cp -r seo-geo-audit/* ~/.claude/skills/
    ```
 
    </details>

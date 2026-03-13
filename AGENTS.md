@@ -4,9 +4,9 @@ Guidelines for AI agents working in this repository.
 
 ## Repository Overview
 
-- **Name**: seo-geo-claude-skills
-- **Repository**: https://github.com/aaron-he-zhu/seo-geo-claude-skills
-- **Author**: Aaron He Zhu
+- **Name**: seo-geo-audit
+- **Repository**: https://github.com/omraval18/seo-geo-audit
+- **Author**: Om Raval
 - **License**: Apache 2.0
 - **Skills Specification**: [Agent Skills](https://agentskills.io/specification.md)
 
@@ -15,7 +15,7 @@ This is a content-only repository (no executable code). It contains 20 SEO and G
 ## Repository Structure
 
 ```
-seo-geo-claude-skills/
+seo-geo-audit/
 ├── research/                         # Phase 1: Market Research (4 skills)
 │   ├── keyword-research/SKILL.md
 │   ├── competitor-analysis/SKILL.md
@@ -78,7 +78,7 @@ All skills are compatible with three skill ecosystems:
 
 | Ecosystem | Spec | Install |
 |-----------|------|---------|
-| **Agent Skills** | [agentskills.io/specification.md](https://agentskills.io/specification.md) | `npx skills add aaron-he-zhu/seo-geo-claude-skills` |
+| **Agent Skills** | [agentskills.io/specification.md](https://agentskills.io/specification.md) | `npx skills add omraval18/seo-geo-audit` |
 | **ClawHub** | [openclaw/clawhub skill-format.md](https://github.com/openclaw/clawhub/blob/main/docs/skill-format.md) | ClawHub marketplace |
 | **Vercel Labs skills** | [vercel-labs/skills find-skills](https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md) | `npx skills find seo` |
 
@@ -182,30 +182,30 @@ Every skill works at Tier 1. Tool integration enhances but never gates functiona
 
 **Skills CLI** (recommended — works with [35+ agents](https://skills.sh)):
 ```bash
-npx skills add aaron-he-zhu/seo-geo-claude-skills
+npx skills add omraval18/seo-geo-audit
 ```
 
 **Claude Code Plugin**:
 ```bash
-/plugin marketplace add aaron-he-zhu/seo-geo-claude-skills
+/plugin marketplace add omraval18/seo-geo-audit
 ```
 
 **Git Submodule** (version-pinned):
 ```bash
-git submodule add https://github.com/aaron-he-zhu/seo-geo-claude-skills.git .claude/skills/seo-geo
+git submodule add https://github.com/omraval18/seo-geo-audit.git .claude/skills/seo-geo
 ```
 
 ## Checking for Updates
 
 Once per session, agents should check for updates:
 
-1. Fetch `https://raw.githubusercontent.com/aaron-he-zhu/seo-geo-claude-skills/main/VERSIONS.md`
+1. Fetch `https://raw.githubusercontent.com/aaron-he-zhu/seo-geo-audit/main/VERSIONS.md`
 2. Compare remote versions against locally installed skill metadata versions
 3. If 2+ skills have updates OR any skill has a major version bump, notify the user:
 
 ```
 SEO & GEO Skills update available: [list updated skills with old → new versions]
-Run: npx skills add aaron-he-zhu/seo-geo-claude-skills
+Run: npx skills add omraval18/seo-geo-audit
 ```
 
 4. Do not block the user's workflow for update checks. Notify non-intrusively.
